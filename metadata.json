@@ -1,0 +1,8 @@
+{
+  "name": "Jejak Hijau — Hidup Minim Sampah & Produk Ramah Lingkungan",
+  "description": "Platform kampanye hidup minim sampah (zero waste lifestyle), edukasi sustainability prinsip 5R, panduan DIY pemanfaatan barang bekas, katalog produk ramah lingkungan, dan konsultasi Zero Waste AI 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
